@@ -7,6 +7,14 @@
 [![codecov](https://codecov.io/gh/shaanmajid/llmstxt-standalone/graph/badge.svg)](https://codecov.io/gh/shaanmajid/llmstxt-standalone)
 [![prek](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/j178/prek/master/docs/assets/badge-v0.json)](https://github.com/j178/prek)
 
+> [!IMPORTANT]
+> This project is archived. Zensical generates `llms.txt`, `llms-full.txt`, and
+> per-page Markdown natively from the same `llmstxt` plugin configuration since
+> [v0.0.67](https://github.com/zensical/zensical/releases/tag/v0.0.67)
+> ([zensical/zensical#986](https://github.com/zensical/zensical/pull/986)).
+> Remove `llmstxt-standalone` from your build and keep the `llmstxt` plugin
+> entry in your configuration.
+
 Generate `/llms.txt`, `/llms-full.txt`, and per-page markdown files from built HTML documentation, following the [llms.txt spec](https://llmstxt.org/).
 
 This tool works on pre-built HTML, making it useful for environments that cannot run MkDocs plugins (e.g., [Zensical](https://zensical.com/)) or when you want llms.txt generation as a separate build step. For standard MkDocs workflows, see [mkdocs-llmstxt](https://github.com/pawamoy/mkdocs-llmstxt).
